@@ -1,0 +1,20 @@
+{
+  "appName": "BC Groups Manager",
+  "groupName": "My BC Group",
+  "theme": {
+    "primaryColor": "#4CAF50",
+    "secondaryColor": "#FFC107",
+    "backgroundColor": "#F5F5F5",
+    "textColor": "#212121"
+  },
+  "features": {
+    "dashboard": true,
+    "members": true,
+    "bcEvents": true,
+    "settings": true
+  },
+  "about": {
+    "description": "Offline-first app for managing BC (Bisi Committee) groups in rural communities. Track contributions, winners, members, and BC cycles locally with AsyncStorage."
+  }
+}
+
